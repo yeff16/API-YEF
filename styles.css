@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: whitesmoke;
+}
+
+h1 {
+  background: #6366f1;
+  color: white;
+  padding: 1rem;
+}
+
+#characters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid #6366f1;
+  border-radius: 6px;
+  padding: 0.5rem;
+  width: 150px;
+}
+
+.card img {
+  max-width: 100%;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+#json-output {
+  text-align: left;
+  background: #111827;
+  color: #f9fafb;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+}
